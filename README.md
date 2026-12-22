@@ -1,3 +1,9 @@
+## Hire Me
+
+- Upwork: https://www.upwork.com/freelancers/~01a2f46c9bbaeb18e8
+- Fiverr: https://www.fiverr.com/chanchaldas71/
+- Medium: https://medium.com/@abhijitdasofficial
+
 👨‍💻 About Me
 
 Hi, I'm Abhijit Das — Cybersecurity & OSINT Specialist, focused on Open Source Intelligence (OSINT), digital investigations, cybersecurity research, digital forensics, threat intelligence, penetration testing, and online safety.
